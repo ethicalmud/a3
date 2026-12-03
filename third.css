@@ -1,0 +1,52 @@
+body {
+    background-color: rgb(135, 203, 225);
+}
+
+h2{
+    font-size: 2rem;
+}
+ 
+header{
+
+background-color: rgb(75, 185, 226);
+height: 150px;
+
+}
+
+.container{
+    width: 80%;
+    min-height: 80vh;
+}
+
+a{
+    background-color: rgb(71, 149, 178);
+    padding: 0.8em 1.5em;
+    border-radius: 5em;
+}
+
+.info {
+    background-color: rgb(255, 255, 255);
+    color: rgb(86, 11, 11);
+    font-weight: bold;
+    border: 4px solid rgb(74, 20, 10);
+    padding: 20px;
+    
+        
+}
+
+span{
+    color: rgb(255, 255, 255); 
+    font-family: 'Times New Roman', Times, serif;
+}
+
+p {
+    font-size: 1rem;
+    color: rgb(0, 0, 0);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+img {
+    border: 4px solid rgb(240, 113, 91);
+    width: 30%;
+    height: 30%;
+    margin-top: 20px;
+}
